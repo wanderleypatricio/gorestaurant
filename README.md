@@ -1,3 +1,13 @@
+# GoRestaurant
+
+Frontend do exercício GoRestaurant do Ignite, no domínio de cardápio de restaurante.
+
+## Como explorar o projeto
+
+O código está em `src/`, os dados em `server.json` e os scripts em `package.json`.
+
+## Documentação original
+
 <img src=".github/ignite.png" alt="Ignite" >
 
 <h3 align="center">
